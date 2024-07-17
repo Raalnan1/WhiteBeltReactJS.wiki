@@ -46,7 +46,7 @@ Before you begin, ensure you have met the following requirements:
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/your-username/white-belt-react-js.git
+    git clone https://github.com/Raalnan1/white-belt-react-js.git
     ```
 
 2. Navigate to the project directory:
